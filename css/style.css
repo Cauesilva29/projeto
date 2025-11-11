@@ -1,0 +1,138 @@
+@charset 'utf-8';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: linear-gradient(to right, #67AADB, #4598d3, #1f8ad7);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background-color: #dfdededd;
+    width: 350px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border-radius: 5px;
+
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+img{
+    border-radius: 5px;
+}
+
+
+
+input{
+    padding-left: 10px;
+    height: 100%;
+    width: 280px;
+    margin-bottom: 10px;
+    outline: none;
+    border-radius: 5px;
+    border: solid 1px #67AADB;
+
+}
+
+input::placeholder{
+    color: #67AADB;
+}
+
+button{
+    padding: 10px;
+    border: none;
+    background-color: #67AADB;
+    color: #fff;
+}
+
+button:hover{
+    cursor: pointer;
+    margin-top: 5px;
+    background-color:#0039DB;
+    color: #000;
+}
+
+.botoes{
+    margin-top: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+a{
+    text-decoration: none;
+    color:#67AADB ;
+    
+}
+
+a:hover{
+    color:#0039DB ;
+}
+
+
+.input-login{
+    display: flex;
+    position: relative;
+    height: 35px;
+    width: 250px;
+    margin-bottom: 10px;
+}
+
+.input-login i{/*aqui está a tag do Ìcone que fica dentro do input*/
+    position: absolute;/*Absolute deixa este elemento "solto" sua posição não é mais definida de maneira normal, se baseia no elemento pai*/
+    top: 10px;
+    right: 5px;
+    color: #67AADB;
+    
+}
+
+.input-login input{
+    position:absolute;
+    height: 100%;
+    width: 100%;
+}
+
+.input-senha{
+    display: flex;
+    position: relative;
+    height: 35px;
+    width: 250px;
+    margin-bottom: 10px;
+}
+
+.input-senha input{
+    position:absolute;
+    height: 100%;
+    width: 100%;
+    
+}
+
+.input-senha i{
+    position: absolute;
+    top: 10px;
+    right: 5px;
+    color: #67AADB;
+}
